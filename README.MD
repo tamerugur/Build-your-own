@@ -1,0 +1,1 @@
+This project is me trying to build things from scratch — a web server, database, filesystem, and related components — to understand core programming and systems concepts more deeply.
